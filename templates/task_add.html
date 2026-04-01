@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Yangi Task Qo'shish</title>
+</head>
+<body>
+<h1>Yangi task qo'shish</h1>
+
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Saqlash</button>
+</form>
+
+<br>
+<hr>
+<a href="{% url 'task' %}">Orqaga</a>
+
+</body>
+</html>

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<p>Batafsil ma'lumot {{ task.name }} uchun</p>
+    <p>Name: {{ task.task }}</p>
+    <p>task_description: {{ task.task_description }}</p>
+    <p>Created: {{ task.created_at }}</p>
+<a href="{% url 'task_update' task.pk %}">taskni yangilash</a> <br>
+<a href="{% url 'task_delete' task.pk %}">taskni o'chirish</a>
+
+</body>
+</html>

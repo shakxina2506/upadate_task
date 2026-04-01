@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tasklar Ro'yxati</title>
+</head>
+<body>
+<p>Vazifalar Ro'yxati</p>
+
+<hr>
+
+{% for task in tasks %}
+    <a href="{% url 'task_detail' task.pk %}">{{ task.task }}</a><br>
+    <hr>
+{% empty %}
+    <p>Hozircha task yo'q</p>
+{% endfor %}
+
+<a href="{% url 'task_add' %}">Yangi task qo'shish</a><br>
+<a href="{% url 'home' %}">Back to Home</a>
+<hr>
+</body>
+</html>

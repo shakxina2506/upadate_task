@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<p> ma'lumotni yangilash</p>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">yangilanish</button>
+</form>
+<a href="{% url 'task' %}">Orqaga</a>
+
+</body>
+</html>
